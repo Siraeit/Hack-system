@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ยินดีต้อนรับ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ตั้งค่าพื้นฐาน */
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Prompt', sans-serif;
+            /* พื้นหลังแบบไล่สี (Gradient) จากม่วงไปฟ้า */
+            background: linear-gradient(135deg, #727272 0%, #242424 100%);
+            color: #333;
+        }
+
+        /* จัดกึ่งกลางหน้าจอ */
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            text-align: center;
+        }
+
+        /* กล่องใสๆ รองหลัง (Glassmorphism effect) */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 400px;
+            width: 80%;
+            animation: fadeIn 1s ease-in-out; /* เอฟเฟกต์ค่อยๆ ปรากฏ */
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: #4a4a4a;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* ปุ่มสวยๆ */
+        .btn-glow {
+            display: inline-block;
+            padding: 15px 40px;
+            color: white;
+            background: linear-gradient(45deg, #b6b6b6, #414141);
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(36, 36, 36, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        /* เอฟเฟกต์ตอนชี้เมาส์ */
+        .btn-glow:hover {
+            transform: translateY(-3px); /* ลอยขึ้น */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Keyframes สำหรับอนิเมชั่น */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Hack system</h1>
+            <p>ระบบเว็บนี้ที่สามารถทำได้นั้นคือการเจราะระบบ ซองทรูมันนี่ ผ่าน API ด้วยเลข IP<br>ขั้นตอนการเจาะระบบจะทำให้ CPU ทำงานหนัก </p>
+            <button onclick="window.location.href='https://www.xnxx.com/'">กดปุ่มเพื่อเริ่มเพื่อการเจาะระบบผ่าน IP A.P.I.90 </button>
+        </div>
+    </div>
+
+</body>
+</html>
